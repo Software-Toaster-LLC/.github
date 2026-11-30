@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" role="img" aria-label="">
+<style>
+rect{transform-box:fill-box;transform-origin:50% 100%;animation:hop 4.6s cubic-bezier(.3,1.15,.4,1) infinite}
+@keyframes hop{
+  0%,60%,100%{transform:translateY(0) rotate(0)}
+  70%{transform:translateY(-3px) rotate(-6deg)}
+  78%{transform:translateY(-1px) rotate(3deg)}
+  86%{transform:translateY(0)}
+}
+@media (prefers-reduced-motion: reduce){rect{animation:none}}
+</style>
+<rect x="2" y="2" width="20" height="20" rx="5" fill="#FFC224"/>
+</svg>
